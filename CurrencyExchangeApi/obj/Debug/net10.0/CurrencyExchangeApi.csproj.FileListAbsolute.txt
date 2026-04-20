@@ -1,0 +1,8 @@
+C:\Users\ADMIN\Desktop\Muruga\api\CurrencyExchangeApi\obj\Debug\net10.0\CurrencyExchangeApi.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Desktop\Muruga\api\CurrencyExchangeApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\ADMIN\Desktop\Muruga\api\CurrencyExchangeApi\obj\Debug\net10.0\CurrencyExchangeApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Desktop\Muruga\api\CurrencyExchangeApi\obj\Debug\net10.0\CurrencyExchangeApi.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Desktop\Muruga\api\CurrencyExchangeApi\obj\Debug\net10.0\CurrencyExchangeApi.AssemblyInfo.cs
+C:\Users\ADMIN\Desktop\Muruga\api\CurrencyExchangeApi\obj\Debug\net10.0\CurrencyExchangeApi.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Desktop\Muruga\api\CurrencyExchangeApi\obj\Debug\net10.0\CurrencyExchangeApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ADMIN\Desktop\Muruga\api\CurrencyExchangeApi\obj\Debug\net10.0\CurrencyExchangeApi.MvcApplicationPartsAssemblyInfo.cache
